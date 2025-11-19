@@ -1,0 +1,138 @@
+/* Main navigation link container */
+.nav-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* The 'Products' link */
+.nav-link {
+  /* font-weight: bold; */
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* Dropdown panel */
+.dropdown-panel {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 450px;
+  height: 400px;
+  background-color: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px 30px;
+  box-sizing: border-box;
+  z-index: 999;
+}
+.dropdown-panel-2{
+  width: 550px;
+}
+/* Show panel on hover */
+.nav-wrapper:hover .dropdown-panel {
+  display: flex;
+}
+
+/* Two-column layout inside the dropdown */
+.dropdown-columns {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* Individual column */
+.column {
+  width: 48%;
+}
+.line-height{
+  line-height: 3;
+}
+
+/* Headings in each column */
+.column h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #555;
+}
+
+/* Item title */
+.item-title {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #111;
+}
+
+/* Item description */
+.item-desc {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 18px;
+}
+
+/* Optional smooth transitions */
+.dropdown-panel,
+.column {
+  transition: all 0.3s ease;
+}
+@media(max-width:1040px){
+  .dropdown-panel{
+    width: 50vw;
+    height: 37vh;
+  }
+  .dropdown-panel-2{
+    height: 25vh;
+  }
+  .navigationpanel{
+    width: 100vw !important;
+  }
+}
+@media(max-width:440px){
+  .dropdown-panel{
+    width: 97vw;
+    height: 50vh;
+    right: -205%;
+    left: auto;
+  }
+  .dropdown-panel-2{
+    height: 55vh;
+  }
+  .inside-main-content-box-1 button{
+    font-size: 18px !important;
+  }
+}
+#nav-toggle:checked + .hamburger + .inside-navigationpanel2 {
+  border: 1px dotted black;
+}
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 2px 2px 2px green;
+  transform: scale(1.05);
+}
+a {
+  transition: 0.3s;
+  text-decoration: none;
+}
+a:hover {
+  /* box-shadow: 2px 2px 2px green; */
+  color: green;
+  /* font-size: 20px; */
+  transform: scale(1.05);
+}
+.item-title:hover{
+  color: green;
+}
+.secondinside-navigationpanel2 button{
+  white-space: nowrap !important;
+  width: auto;
+}
+.secondinside-navigationpanel2 button:hover{
+  border: 0 !important;
+}
+footer a{
+  color: grey;
+}

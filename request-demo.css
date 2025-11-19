@@ -1,0 +1,440 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+button{
+    cursor: pointer;
+}
+@font-face {
+    font-family:Departuremono;
+    src:url(https://cdn.prod.website-files.com/66b6d7fd4d3e9cef94717176/66f23dcdd9e770db9eba5d57_DepartureMono-Regular.otf)format("opentype");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+  }
+.wholecontainer{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: auto;
+}
+.navigationpanel{
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  /* flex-wrap: wrap; */
+  position: fixed;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+.inside-navigationpanel1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 13%;
+  height: 60px;
+  /* background-color: aqua; */
+}
+.inside-navigationpanel2{
+  width: 87%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  /* background-color: yellowgreen; */
+}
+.secondinside-navigationpanel1 ul{
+  cursor: pointer;
+  display: flex;
+  list-style-type: none;
+  width: 150%;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: bisque; */
+}
+.secondinside-navigationpanel1 a{
+text-decoration: none;
+color: black;
+}
+.secondinside-navigationpanel2{
+  display: flex;
+  /* margin-right: 2%; */
+  justify-content: space-around;
+  align-items: center;
+  width: 30%;
+  /* background-color: bisque; */
+  /* margin-right: 2%; */
+}
+.secondinside-navigationpanel2 button{
+  white-space: nowrap;
+  font-size: 16px;
+  /* margin-right: 20px; */
+  background-color: transparent;
+  padding: 15px 15px;
+  border-radius: 5%;
+  border: 0;
+}
+/* Hamburger styles */
+  #toggle-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 10;
+  }
+/* Hide the checkbox */
+#nav-toggle {
+display: none;
+}
+
+/* Hamburger icon hidden by default */
+.hamburger {
+display: none;
+font-size: 28px;
+cursor: pointer;
+padding: 10px;
+}
+@media(max-width: 1490px){
+  .secondinside-navigationpanel2{
+    width: 40%;
+  }
+}
+/* Mobile styles */
+@media (max-width: 1200px) {
+.hamburger {
+  display: block;
+  position: absolute;
+  right: 7px;
+  top: 2px;
+  z-index: 10;
+}
+
+/* Hide the menu by default */
+.inside-navigationpanel2 {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  padding: 20px 0;
+  border-top: 1px solid #ccc;
+  z-index: 9;
+}
+
+/* Show menu when checkbox is checked */
+#nav-toggle:checked + .hamburger + .inside-navigationpanel2 {
+      display: flex;
+      width: 100vw;
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+    }
+
+.secondinside-navigationpanel1 ul {
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: auto;
+}
+
+.secondinside-navigationpanel2 {
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 28%;
+}
+
+.secondinside-navigationpanel2 button {
+  width: 100%;
+  margin-right: 0;
+  white-space: break-spaces;
+}
+}
+@media (max-width: 1300px){
+.navigationpanel{
+  width: 99vw;
+}
+.inside-navigationpanel2{
+  width: 99vw;
+}
+.inside-navigationpanel1{
+  width: fit-content;
+  margin-left: 2%;
+  margin-right: 2%;
+}
+}
+/* gradient  */
+.hero_gradient-cloud{
+  background-image: radial-gradient(circle farthest-corner at 50% 0%, #3fd180, #63c8ee 40%, #a9a7ff 80%, #e41b47);
+  opacity: .4;
+  filter: blur(50px);
+  width: 100%;
+  height: 320px;
+  position: absolute;
+  inset: -10% auto -200px auto;
+}
+/* main-content  */
+.main-content{
+    width: 80vw;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    margin-top: 10%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.About-Harckerrank{
+    display: flex;
+    width: 35vw;
+    height: 49vh;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+.About-Harckerrank h1{
+    font-size: 60px;
+    font-weight: 100;
+}
+.About-Harckerrank span{
+    font-family: Departuremono;
+    color: #18b954;
+}
+.About-Harckerrank p{
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+.About-Harckerrank ul{
+    list-style-type:none;
+    line-height: 200%;
+    font-size: 18px;
+    /* margin-top: 3%; */
+}
+.About-Harckerrank ul li{
+    display: flex;
+    flex-direction: row;
+}
+.About-Harckerrank ul li::before {
+    content: url(image-loginpage/check-bullet.svg);
+    margin-right: 8px;
+  }
+.form-card {
+    position: relative;
+    background: #0b0f1a;
+    padding: 30px;
+    width: 32vw;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    color: white;
+    line-height: 2;
+    padding-bottom: 60px;
+    overflow: hidden;
+}
+.form-card::before {
+    content: "";
+    position: absolute;
+    top: -50px;
+    left: -80px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, #1f3eff55 80%, #a9a7ff 20%, transparent 100%);
+    filter: blur(60px);
+    z-index: 0;
+  }
+  
+.form-card form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+.form-card label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+
+.form-group {
+    width: 100%;
+    z-index: 1;
+  }
+
+.half-width {
+    width: 48%;
+  }
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background: #0b0f1a;
+    color: white;
+    font-size: 14px;
+  }
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #00ffcc;
+  }
+
+.form-footer {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 10px;
+  }
+
+.form-footer a {
+    color: #00ffcc;
+    text-decoration: none;
+  }
+
+.submit-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #1dd662;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+.submit-button:hover {
+    background: #18b954;
+  }
+.blue-gradient{
+    width: 100% !important;
+    margin-top: 5%;
+    background-color: black;
+}
+/* footer-section */
+.footer-box{
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    padding-top: 2%;
+    padding-bottom: 2%;
+  }
+  .inside-footer-box-1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: start;
+    color: grey;
+    font-size: 14px;
+    background-color: black;
+  }
+  .inside-footer-box-1:first-child{
+    margin-right: 200px;
+  }
+  .inside-footer-box-1 li{
+    list-style-type: none;
+    line-height: 400%;
+    font-weight: 100;
+  }
+  .inside-footer-box-1-header{
+    font-weight: 900;
+    color: white;
+    font-size: 25px;
+  }
+  .inside-footer-box-2{
+    display: flex;
+    width: 100%;
+    /* flex-direction: column; */
+    justify-content: space-between;
+    align-items: end;
+  
+  }
+  .footer-copyright{
+    display: flex;
+    flex-direction: column;
+    color: grey;
+    margin-left: 5%;
+    margin-top: 4%;
+    justify-content: space-between;
+    align-items: start;
+    flex-wrap: wrap;
+    line-height: 200%;
+    font-size: 14px;
+    font-weight: 100;
+  }
+  .footer-copyright-2{
+    display: flex;
+    flex-direction: column;
+    margin-right: 5%;
+    margin-top: 4%;
+    justify-content: space-between;
+    align-items: end;
+    flex-wrap: wrap;
+    line-height: 200%;
+    font-size: 14px;
+    font-weight: 100;
+  }
+  .inside-footer-box-2 img{
+    width: 60%;
+  }
+  .footer-icon{
+    color: white;
+    letter-spacing: 8px;
+    font-size: 22px;
+  }
+  .footer-policy{
+    color: grey;
+    font-size: 14px;
+  }
+@media(max-width:1040px){
+  .inside-footer-box-1 li{
+    line-height: 3;
+    font-size: 25px;
+    margin-left: 5%;
+  }
+  .inside-footer-box-2 {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+    justify-content: space-between;
+    align-items: end;
+}
+  .inside-footer-box-1 {
+  flex-wrap: wrap;
+  flex-direction: column;
+  width: 50%;
+  margin-left: 2%;
+  font-size: 20px;
+}
+.footer-copyright-2{
+  align-items: flex-start;
+  margin-left: 5%;
+}
+}
+@media(max-width:440px){
+  .inside-footer-box-1 li{
+    line-height: 2;
+    font-size: 18px;
+  }
+  .inside-footer-box-1{
+    width: 70%;
+  }
+  .main-content{
+    flex-direction: column;
+  }
+  .About-Harckerrank{
+    width: auto;
+    height: 100vh;
+  }
+  .form-card{
+    width: auto;
+  }
+}

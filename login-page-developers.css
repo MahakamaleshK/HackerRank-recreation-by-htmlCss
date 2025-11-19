@@ -1,0 +1,374 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+button{
+    cursor: pointer;
+}
+@font-face {
+    font-family:Departuremono;
+    src:url(https://cdn.prod.website-files.com/66b6d7fd4d3e9cef94717176/66f23dcdd9e770db9eba5d57_DepartureMono-Regular.otf)format("opentype");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+  }
+.wholecontainer{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: auto;
+}
+.navigationpanel{
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  /* flex-wrap: wrap; */
+  position: fixed;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+.inside-navigationpanel1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 13%;
+  height: 60px;
+  /* background-color: aqua; */
+}
+.inside-navigationpanel2{
+  width: 87%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  /* background-color: yellowgreen; */
+}
+.secondinside-navigationpanel1 ul{
+  cursor: pointer;
+  display: flex;
+  list-style-type: none;
+  width: 150%;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: bisque; */
+}
+.secondinside-navigationpanel1 a{
+text-decoration: none;
+color: black;
+}
+.secondinside-navigationpanel2{
+  display: flex;
+  /* margin-right: 2%; */
+  justify-content: space-around;
+  align-items: center;
+  width: 30%;
+  /* background-color: bisque; */
+  /* margin-right: 2%; */
+}
+.secondinside-navigationpanel2 button{
+  white-space: nowrap;
+  font-size: 16px;
+  /* margin-right: 20px; */
+  background-color: transparent;
+  padding: 15px 15px;
+  border-radius: 5%;
+  border: 0;
+}
+/* Hamburger styles */
+  #toggle-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 10;
+  }
+/* Hide the checkbox */
+#nav-toggle {
+display: none;
+}
+
+/* Hamburger icon hidden by default */
+.hamburger {
+display: none;
+font-size: 28px;
+cursor: pointer;
+padding: 10px;
+}
+@media(max-width: 1490px){
+  .secondinside-navigationpanel2{
+    width: 40%;
+  }
+}
+/* Mobile styles */
+@media (max-width: 1200px) {
+.hamburger {
+  display: block;
+  position: absolute;
+  right: 7px;
+  top: 2px;
+  z-index: 10;
+}
+
+/* Hide the menu by default */
+.inside-navigationpanel2 {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  padding: 20px 0;
+  border-top: 1px solid #ccc;
+  z-index: 9;
+}
+
+/* Show menu when checkbox is checked */
+#nav-toggle:checked + .hamburger + .inside-navigationpanel2 {
+      display: flex;
+      width: 100vw;
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+    }
+
+.secondinside-navigationpanel1 ul {
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: auto;
+}
+
+.secondinside-navigationpanel2 {
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 28%;
+}
+
+.secondinside-navigationpanel2 button {
+  width: 100%;
+  margin-right: 0;
+  white-space: break-spaces;
+}
+}
+@media (max-width: 1300px){
+.navigationpanel{
+  width: 99vw;
+}
+.inside-navigationpanel2{
+  width: 99vw;
+}
+.inside-navigationpanel1{
+  width: fit-content;
+  margin-left: 2%;
+  margin-right: 2%;
+}
+}
+.container {
+    display: flex;
+    height: 94.5vh;
+}
+
+/* Left Panel */
+.left-panel {
+    flex: 1.5;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -999;
+}
+
+.overlay-content {
+    position: relative;
+    /* z-index: 2; */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* slight overlay */
+}
+
+.logo {
+    width: 50px;
+    margin-bottom: 30px;
+}
+
+.overlay-content h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.overlay-content h2 {
+    font-size: 18px;
+    font-weight: normal;
+    opacity: 0.8;
+}
+
+.overlay-content p {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #ccc;
+}
+
+.know-more {
+    color: #00cc66;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Right Panel */
+.right-panel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+
+.form-box {
+    width: 80%;
+    max-width: 400px;
+}
+
+.form-box h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.subtext {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #c3c5f4;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.forgot-link {
+    color: #3b49df;
+    text-decoration: none;
+}
+
+.divider {
+    text-align: center;
+    position: relative;
+    margin: 20px 0;
+}
+
+.divider span {
+    background: white;
+    padding: 0 10px;
+    position: relative;
+    z-index: 2;
+}
+
+.divider::before {
+    content: "";
+    position: absolute;
+    height: 1px;
+    background: #ccc;
+    width: 100%;
+    top: 50%;
+    left: 0;
+    z-index: 1;
+}
+
+.google-btn {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    background: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.social-buttons button {
+    flex: 1;
+    margin: 0 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.signup-text {
+    text-align: center;
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: #3b49df;
+    text-decoration: none;
+}
+@media(max-width:450px){
+  .left-panel{
+      display: none;
+  }
+  .right-panel{
+      width: auto;
+      /* height: 94.5vh; */
+      /* margin: 0; */
+      /* align-items: end; */
+  }
+}

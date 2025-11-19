@@ -1,0 +1,479 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+button{
+    cursor: pointer;
+}
+@font-face {
+    font-family:Departuremono;
+    src:url(https://cdn.prod.website-files.com/66b6d7fd4d3e9cef94717176/66f23dcdd9e770db9eba5d57_DepartureMono-Regular.otf)format("opentype");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+  }
+.wholecontainer{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: auto;
+}
+.navigationpanel{
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  /* flex-wrap: wrap; */
+  position: fixed;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+.inside-navigationpanel1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 13%;
+  height: 60px;
+  /* background-color: aqua; */
+}
+.inside-navigationpanel2{
+  width: 87%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  /* background-color: yellowgreen; */
+}
+.secondinside-navigationpanel1 ul{
+  cursor: pointer;
+  display: flex;
+  list-style-type: none;
+  width: 150%;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: bisque; */
+}
+.secondinside-navigationpanel1 a{
+text-decoration: none;
+color: black;
+}
+.secondinside-navigationpanel2{
+  display: flex;
+  /* margin-right: 2%; */
+  justify-content: space-around;
+  align-items: center;
+  width: 30%;
+  /* background-color: bisque; */
+  /* margin-right: 2%; */
+}
+.secondinside-navigationpanel2 button{
+  white-space: nowrap;
+  font-size: 16px;
+  /* margin-right: 20px; */
+  background-color: transparent;
+  padding: 15px 15px;
+  border-radius: 5%;
+  border: 0;
+}
+/* Hamburger styles */
+  #toggle-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 10;
+  }
+/* Hide the checkbox */
+#nav-toggle {
+display: none;
+}
+
+/* Hamburger icon hidden by default */
+.hamburger {
+display: none;
+font-size: 28px;
+cursor: pointer;
+padding: 10px;
+}
+@media(max-width: 1490px){
+  .secondinside-navigationpanel2{
+    width: 40%;
+  }
+
+}
+/* Mobile styles */
+@media (max-width: 1200px) {
+.hamburger {
+  display: block;
+  position: absolute;
+  right: 7px;
+  top: 2px;
+  z-index: 10;
+}
+
+/* Hide the menu by default */
+.inside-navigationpanel2 {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  padding: 20px 0;
+  border-top: 1px solid #ccc;
+  z-index: 9;
+}
+
+/* Show menu when checkbox is checked */
+#nav-toggle:checked + .hamburger + .inside-navigationpanel2 {
+      display: flex;
+      width: 100vw;
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+    }
+
+.secondinside-navigationpanel1 ul {
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: auto;
+}
+
+.secondinside-navigationpanel2 {
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 28%;
+}
+
+.secondinside-navigationpanel2 button {
+  width: 100%;
+  margin-right: 0;
+  white-space: break-spaces;
+}
+}
+@media (max-width: 1300px){
+.navigationpanel{
+  width: 99vw;
+}
+.inside-navigationpanel2{
+  width: 99vw;
+}
+.inside-navigationpanel1{
+  width: fit-content;
+  margin-left: 2%;
+  margin-right: 2%;
+}
+}
+
+.container {
+    display: flex;
+    height: 94.5vh;
+}
+
+/* Left Panel */
+.left-panel {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: #ffffff;
+}
+
+.logo {
+    width: 40%;
+    margin-bottom: 40px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    margin-left: 10%;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.login-box h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+.input-group .icon {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.remember-me {
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.next-btn {
+    width: 100%;
+    background: #1ba94c;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.name-fields {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .name-fields input {
+    flex: 1;
+  }
+  input[type="text"]{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+.divider {
+    text-align: center;
+    position: relative;
+    margin: 20px 0;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    height: 1px;
+    background: #ddd;
+    position: absolute;
+    top: 50%;
+    width: 45%;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+.social-btn {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    background: white;
+}
+.bottom-text {
+    font-size: 13px;
+    text-align: center;
+    color: #555;
+}
+
+.bottom-text a {
+    color: #1b6ef3;
+    text-decoration: none;
+}
+
+/* Right Panel */
+.right-panel {
+    flex: 2;
+    background: radial-gradient(23.3% 47.34% at 23.3% 15.14%, rgba(33, 186, 122, .2) 0, 
+    rgba(33, 186, 122, 0) 69.85%), radial-gradient(79.07% 37.31% at 25.07% -8.28%, 
+    rgba(14, 78, 183, .7) 0, rgba(14, 78, 183, 0) 100%), radial-gradient(114.42% 33.64% 
+    at 50% -5.76%, rgba(12, 148, 188, .5) 0, rgba(0, 0, 0, .5) 100%), linear-gradient(0deg,
+     #050910, #050910), #12274a;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    align-items: center;
+}
+.name-fields {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .name-fields input {
+    flex: 1;
+  }
+  input[type="text"], input[type="email"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  @media(max-width:1050px){
+    .right-panel{
+        flex: 1 !important;
+    }
+  }
+.info-box img{
+    width: 30vw;
+    margin: auto;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  @font-face {
+    font-family: "Dusseldot";
+    src: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/108082/Dusseldot-variable-web.woff2")
+        format("woff2 supports variations"),
+      url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/108082/Dusseldot-variable-web.woff2")
+        format("woff2-variations");
+    font-display: swap;
+    font-weight: 50 250;
+  }
+  .right-panel span{
+    font-size: 55px;
+    font-family: "Dusseldot";
+    text-shadow: -5px 6px 13px rgba(150, 150, 150, 1);
+    position: absolute;
+    width: 80px;
+    height: 250px;
+    top: 35%;
+    /* left: 50%; */
+    transform-origin: bottom center;
+    text-align: center;
+    color: greenyellow;
+    font-weight: 250;
+    font-variation-settings: "wdth" 50;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+  }
+
+  /* Animate rotation + width stretch/reappear for each letter */
+  @keyframes rotateAndScramble {
+    0% {
+      transform: rotate(var(--angle)) translateX(-50%);
+      font-variation-settings: "wdth" 50;
+      opacity: 1;
+    }
+    20% {
+      font-variation-settings: "wdth" 145;
+      opacity: 0.8;
+    }
+    30% {
+      font-variation-settings: "wdth" 155;
+    }
+    50% {
+      font-variation-settings: "wdth" 250;
+      opacity: 0.2;
+    }
+    70% {
+      font-variation-settings: "wdth" 155;
+    }
+    80% {
+      font-variation-settings: "wdth" 145;
+      opacity: 0.8;
+    }
+    100% {
+      transform: rotate(calc(var(--angle) + 360deg)) translateX(-50%);
+      font-variation-settings: "wdth" 50;
+      opacity: 1;
+    }
+  }
+
+  /* Assign angles and animation to each letter */
+  .ch1  { --angle: 0deg; animation-name: rotateAndScramble; }
+  .ch2  { --angle: 17deg; animation-name: rotateAndScramble; }
+  .ch3  { --angle: 34deg; animation-name: rotateAndScramble; }
+  .ch4  { --angle: 51deg; animation-name: rotateAndScramble; }
+  .ch5  { --angle: 68deg; animation-name: rotateAndScramble; }
+  .ch6  { --angle: 85deg; animation-name: rotateAndScramble; }
+  .ch7  { --angle: 102deg; animation-name: rotateAndScramble; }
+  .ch8  { --angle: 119deg; animation-name: rotateAndScramble; }
+  .ch9  { --angle: 136deg; animation-name: rotateAndScramble; }
+  .ch10 { --angle: 153deg; animation-name: rotateAndScramble; }
+  .ch11 { --angle: 170deg; animation-name: rotateAndScramble; }
+  .ch12 { --angle: 187deg; animation-name: rotateAndScramble; }
+  .ch13 { --angle: 204deg; animation-name: rotateAndScramble; }
+  .ch14 { --angle: 221deg; animation-name: rotateAndScramble; }
+  .ch15 { --angle: 238deg; animation-name: rotateAndScramble; }
+  .ch16 { --angle: 255deg; animation-name: rotateAndScramble; }
+  .ch17 { --angle: 272deg; animation-name: rotateAndScramble; }
+  .ch18 { --angle: 289deg; animation-name: rotateAndScramble; }
+  .ch19 { --angle: 306deg; animation-name: rotateAndScramble; }
+  .ch20 { --angle: 323deg; animation-name: rotateAndScramble; }
+  .ch21 { --angle: 340deg; animation-name: rotateAndScramble; }
+  /* Assign angles and animation */
+  .ch1  { --angle: 0deg; animation-name: rotateAndScramble; }
+  .ch2  { --angle: 17deg; animation-name: rotateAndScramble; }
+  .ch3  { --angle: 34deg; animation-name: rotateAndScramble; }
+  .ch4  { --angle: 51deg; animation-name: rotateAndScramble; }
+  .ch5  { --angle: 68deg; animation-name: rotateAndScramble; }
+  .ch6  { --angle: 85deg; animation-name: rotateAndScramble; }
+  .ch7  { --angle: 102deg; animation-name: rotateAndScramble; }
+  .ch8  { --angle: 119deg; animation-name: rotateAndScramble; }
+  .ch9  { --angle: 136deg; animation-name: rotateAndScramble; }
+  .ch10 { --angle: 153deg; animation-name: rotateAndScramble; }
+  .ch11 { --angle: 170deg; animation-name: rotateAndScramble; }
+  .ch12 { --angle: 187deg; animation-name: rotateAndScramble; }
+  .ch13 { --angle: 204deg; animation-name: rotateAndScramble; }
+  .ch14 { --angle: 221deg; animation-name: rotateAndScramble; }
+  .ch15 { --angle: 238deg; animation-name: rotateAndScramble; }
+  .ch16 { --angle: 255deg; animation-name: rotateAndScramble; }
+  .ch17 { --angle: 272deg; animation-name: rotateAndScramble; }
+  .ch18 { --angle: 289deg; animation-name: rotateAndScramble; }
+  .ch19 { --angle: 306deg; animation-name: rotateAndScramble; }
+  .ch20 { --angle: 323deg; animation-name: rotateAndScramble; }
+  .ch21 { --angle: 340deg; animation-name: rotateAndScramble; }
+@media(max-width:450px){
+    .right-panel{
+        display: none;
+    }
+    .left-panel{
+        width: auto;
+        height: auto;
+        margin: 0;
+        align-items: end;
+    }
+    .left-panel img{
+        width: 60%;
+        margin: 0;
+        padding: 0;
+    }
+}
